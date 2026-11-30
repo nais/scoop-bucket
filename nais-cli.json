@@ -1,15 +1,15 @@
 {
-  "version": "8.8.2",
+  "version": "8.9.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/nais/cli/releases/download/v8.8.2/nais-cli_windows_amd64.tgz",
+      "url": "https://github.com/nais/cli/releases/download/v8.9.0/nais-cli_windows_amd64.tgz",
       "bin": ["nais.exe"],
-      "hash": "190e234de68ffafa8ec2f528bbbd8851e43ac40a1a5468ee7ad7afb5d5521085"
+      "hash": "71ebe64d7fff03e06349a1371e4abe307708dd43a322738b261e909c9ff51b65"
     },
     "arm64": {
-      "url": "https://github.com/nais/cli/releases/download/v8.8.2/nais-cli_windows_arm64.tgz",
+      "url": "https://github.com/nais/cli/releases/download/v8.9.0/nais-cli_windows_arm64.tgz",
       "bin": ["nais.exe"],
-      "hash": "68db4db4ec2892ebcd4bd66552a7f361361b834ecfcbca6f48b8269819b7395f"
+      "hash": "6379a522917861a2c09624a98bee7802d8b9a05e73ecc0f13c1df1ae14322e65"
     }
   },
   "homepage": "https://github.com/nais/cli",
