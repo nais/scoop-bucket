@@ -1,9 +1,9 @@
 {
-  "version": "v1.22.0",
+  "version": "v1.22.1",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/nais/device/releases/download/v1.22.0/naisdevice_windows_amd64.exe",
-      "hash": "95C682593DA6006C65F6AB9CBABADE5EF265EE352F5264054CFB87C5E0E8D7EF",
+      "url": "https://github.com/nais/device/releases/download/v1.22.1/naisdevice_windows_amd64.exe",
+      "hash": "D10F3131CA279D7E597768EC212A23A4651BFC7897406423EBF8C786C909D563",
       "installer": {
         "script": [
           "Write-Output \"Executing installer at $dir\\$fname\"",
@@ -21,8 +21,8 @@
       ]
     },
     "arm64": {
-      "url": "https://github.com/nais/device/releases/download/v1.22.0/naisdevice_windows_arm64.exe",
-      "hash": "41E5A0B78E421CBE592719319FED2E182B950AC141406FF6386B965F562F662C",
+      "url": "https://github.com/nais/device/releases/download/v1.22.1/naisdevice_windows_arm64.exe",
+      "hash": "C714328727C62E9F8E36E5FB49551C1DA24C4B73D211FA8C0439A5113FC75D25",
       "installer": {
         "script": [
           "Write-Output \"Executing installer at $dir\\$fname\"",
